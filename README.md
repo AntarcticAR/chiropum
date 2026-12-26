@@ -100,6 +100,12 @@ llegue más gente a la pelea.
 
 <div align="center">
 <br>
+<b>Seguinos</b><br>
+<a href="https://www.youtube.com/@AntarcticAR">YouTube</a> ·
+<a href="https://www.instagram.com/antarctic.ar">Instagram</a> ·
+<a href="https://www.tiktok.com/@antarctic.ar">TikTok</a> ·
+<a href="https://x.com/Antarctic_AR">X</a>
+<br><br>
 <sub>En español, inglés, portugués y francés · Violencia animada, sin sangre ·
 <a href="https://chiropum.antarctic.ar/privacidad">Privacidad</a></sub>
 </div>

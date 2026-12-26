@@ -98,6 +98,12 @@ join the fight.
 
 <div align="center">
 <br>
+<b>Follow us</b><br>
+<a href="https://www.youtube.com/@AntarcticAR">YouTube</a> ·
+<a href="https://www.instagram.com/antarctic.ar">Instagram</a> ·
+<a href="https://www.tiktok.com/@antarctic.ar">TikTok</a> ·
+<a href="https://x.com/Antarctic_AR">X</a>
+<br><br>
 <sub>In English, Spanish, Portuguese and French · Cartoon violence, no blood ·
 <a href="https://chiropum.antarctic.ar/privacy">Privacy</a></sub>
 </div>
