@@ -1,0 +1,105 @@
+<div align="center">
+
+<img src="img/portada.png" alt="ChiroPum! Three armed aliens ready to fight" width="100%">
+
+# 👽 Three species. Three arenas. Zero patience.
+
+**Greys, reptilians and insectoids are at war, and someone is missing: you.**<br>
+First-person shooting, short matches, no fuss: open it, pick a mode and you are in.
+
+<a href="https://github.com/sehogas/chiropum/releases"><img src="img/download-windows.svg" alt="Free download for Windows" width="300"></a>
+&nbsp;
+<a href="https://github.com/sehogas/chiropum/releases"><img src="img/download-linux.svg" alt="Free download for Linux" width="300"></a>
+
+**Free · No ads · Nothing sold for real money · Nothing to install**
+
+[🇪🇸 Leer en español](README.md)
+
+<img src="img/partida.gif" alt="Matches against bots in the city, the catacombs and the Martian base" width="600">
+
+</div>
+
+> 🚧 **The first PC version is coming very soon.** Click **Watch → Custom → Releases** above and GitHub will let you know.
+
+## 💥 Pick your fight
+
+| | Mode | How to win |
+|:-:|---|---|
+| 🔵🔴 | **Team Deathmatch** | Four against four. First team to 40 kills |
+| 💀 | **Free For All** | Everyone for themselves, up to 20 kills. Trust no one |
+| 🔪 | **Gun Game** | Every kill swaps your weapon. The last one is the knife |
+
+**Nobody online?** Bots fill the match. You can also play alone against them.
+
+## 🗺️ Three arenas, three ways to fight
+
+<table>
+<tr>
+<td width="33%"><img src="img/marte.jpg" alt="Martian base"></td>
+<td width="33%"><img src="img/ciudad.jpg" alt="City"></td>
+<td width="33%"><img src="img/catacumbas.jpg" alt="Catacombs"></td>
+</tr>
+<tr>
+<td align="center"><b>Martian base</b><br>Gain height on platforms, bridges and containers</td>
+<td align="center"><b>City</b><br>Long streets, cars and scaffolding: watch the corners</td>
+<td align="center"><b>Catacombs</b><br>Dark corridors, torches and scares at arm's length</td>
+</tr>
+</table>
+
+## 😈 Play dirty
+
+- 🧗 **Climb** crates, cars and roofs, and strike from where nobody looks.
+- 🫥 **Hide** in bushes, under tables or in the shadows: bots will not see you.
+- 💣 **Plant a bomb** and set it off just as they walk by.
+- 🔫 **Eight weapons**, from rifle to sniper.
+- 🏆 **Level up**, unlock characters and start a **clan** to climb the weekly ranking.
+
+## 🚀 Playing in a minute
+
+1. **Download** the file for [Windows](https://github.com/sehogas/chiropum/releases) or [Linux](https://github.com/sehogas/chiropum/releases).
+2. **Unzip it** in a folder of yours, such as Documents. There is a single file inside.
+3. **Open it.** No sign-up, no password: your account is created for you.
+
+When a new version comes out, the game tells you and **updates itself**.
+
+<details>
+<summary><b>Windows says "Windows protected your PC"</b></summary>
+<br>
+It shows up because the game does not have a paid Microsoft certificate yet. If you downloaded it from this
+page, click <b>More info</b> and then <b>Run anyway</b>.
+</details>
+
+<details>
+<summary><b>It does not open on Linux</b></summary>
+<br>
+Some programs drop the execute permission when unzipping. Restore it with <code>chmod +x ChiroPum</code>.
+</details>
+
+<details>
+<summary><b>What PC do I need?</b></summary>
+<br>
+64-bit (x86_64) Windows 10 or later, or Linux, a graphics card that supports Vulkan and an internet connection.
+</details>
+
+## 🎮 Controls
+
+| Action | Key | | Action | Key |
+|---|---|---|---|---|
+| Move | `W` `A` `S` `D` | | Shoot | Left click |
+| Jump and climb | `Space` | | Aim down sights | `Q` |
+| Run | `Shift` | | Grenade | `G` |
+| Crouch | `C` | | Bomb, and detonate it | `F` |
+| Reload | `R` | | Scoreboard | `Tab` |
+
+Left-handed? A second set of keys is ready to use, and all of them can be changed in **Settings → Controls**.
+
+## 💬 Found a bug or have an idea?
+
+[Tell us here](https://github.com/sehogas/chiropum/issues). ⭐ And if you had fun, leave a star: it helps more people
+join the fight.
+
+<div align="center">
+<br>
+<sub>In English, Spanish, Portuguese and French · Cartoon violence, no blood ·
+<a href="https://chiropum.antarctic.ar/privacy">Privacy</a></sub>
+</div>

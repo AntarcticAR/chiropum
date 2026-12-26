@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="76" viewBox="0 0 300 76" role="img" aria-label="Free download for Linux">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9d3c"/><stop offset="1" stop-color="#d9651a"/></linearGradient></defs>
+  <rect x="2" y="6" width="296" height="68" rx="16" fill="#7a3208"/>
+  <rect x="2" y="2" width="296" height="66" rx="16" fill="url(#g)"/>
+  <path d="M42 18v22m-11-10 11 11 11-11M29 51h26" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="76" y="28" font-family="Segoe UI,Ubuntu,Helvetica,Arial,sans-serif" font-size="15" fill="#fff3e4">Free download for</text>
+  <text x="76" y="54" font-family="Segoe UI,Ubuntu,Helvetica,Arial,sans-serif" font-size="25" font-weight="700" fill="#fff">Linux</text>
+</svg>
