@@ -13,7 +13,7 @@ Disparos en primera persona, partidas cortas y nada de vueltas: abrís, elegís 
 
 **Gratis · Sin publicidad · Sin compras con dinero real · Sin instalar nada**
 
-[▶️ **Mirá el tráiler**](https://www.youtube.com/watch?v=FHRW4LOe36Y) · [🇬🇧 Read this in English](README.en.md)
+[▶️ **Mirá el tráiler**](https://www.youtube.com/watch?v=bgkx1dTOKWE) · [🇬🇧 Read this in English](README.en.md)
 
 <img src="img/partida.gif" alt="Partidas contra bots en la ciudad, las catacumbas y la base marciana" width="600">
 
