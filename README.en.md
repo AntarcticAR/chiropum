@@ -7,9 +7,9 @@
 **Greys, reptilians and insectoids are at war, and someone is missing: you.**<br>
 First-person shooting, short matches, no fuss: open it, pick a mode and you are in.
 
-<a href="https://github.com/sehogas/chiropum/releases/latest/download/chiropum-windows.zip"><img src="img/download-windows.svg" alt="Free download for Windows" width="300"></a>
+<a href="https://github.com/AntarcticAR/chiropum/releases/latest/download/chiropum-windows.zip"><img src="img/download-windows.svg" alt="Free download for Windows" width="300"></a>
 &nbsp;
-<a href="https://github.com/sehogas/chiropum/releases/latest/download/chiropum-linux.zip"><img src="img/download-linux.svg" alt="Free download for Linux" width="300"></a>
+<a href="https://github.com/AntarcticAR/chiropum/releases/latest/download/chiropum-linux.zip"><img src="img/download-linux.svg" alt="Free download for Linux" width="300"></a>
 
 **Free · No ads · Nothing sold for real money · Nothing to install**
 
@@ -54,7 +54,7 @@ First-person shooting, short matches, no fuss: open it, pick a mode and you are 
 
 ## 🚀 Playing in a minute
 
-1. **Download** the file for [Windows](https://github.com/sehogas/chiropum/releases/latest/download/chiropum-windows.zip) or [Linux](https://github.com/sehogas/chiropum/releases/latest/download/chiropum-linux.zip).
+1. **Download** the file for [Windows](https://github.com/AntarcticAR/chiropum/releases/latest/download/chiropum-windows.zip) or [Linux](https://github.com/AntarcticAR/chiropum/releases/latest/download/chiropum-linux.zip).
 2. **Unzip it** in a folder of yours, such as Documents. There is a single file inside.
 3. **Open it.** No sign-up, no password: your account is created for you.
 
@@ -93,7 +93,7 @@ Left-handed? A second set of keys is ready to use, and all of them can be change
 
 ## 💬 Found a bug or have an idea?
 
-[Tell us here](https://github.com/sehogas/chiropum/issues). ⭐ And if you had fun, leave a star: it helps more people
+[Tell us here](https://github.com/AntarcticAR/chiropum/issues). ⭐ And if you had fun, leave a star: it helps more people
 join the fight.
 
 <div align="center">
