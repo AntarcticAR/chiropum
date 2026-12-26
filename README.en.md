@@ -13,7 +13,7 @@ First-person shooting, short matches, no fuss: open it, pick a mode and you are 
 
 **Free · No ads · Nothing sold for real money · Nothing to install**
 
-[🇪🇸 Leer en español](README.md)
+[▶️ **Watch the trailer**](https://www.youtube.com/watch?v=FHRW4LOe36Y) · [🇪🇸 Leer en español](README.md)
 
 <img src="img/partida.gif" alt="Matches against bots in the city, the catacombs and the Martian base" width="600">
 
