@@ -7,9 +7,9 @@
 **Grises, reptilianos e insectoides se están peleando, y falta alguien: vos.**<br>
 Disparos en primera persona, partidas cortas y nada de vueltas: abrís, elegís y estás adentro.
 
-<a href="https://github.com/sehogas/chiropum/releases"><img src="img/descargar-windows.svg" alt="Descargar gratis para Windows" width="300"></a>
+<a href="https://github.com/sehogas/chiropum/releases/latest/download/chiropum-windows.zip"><img src="img/descargar-windows.svg" alt="Descargar gratis para Windows" width="300"></a>
 &nbsp;
-<a href="https://github.com/sehogas/chiropum/releases"><img src="img/descargar-linux.svg" alt="Descargar gratis para Linux" width="300"></a>
+<a href="https://github.com/sehogas/chiropum/releases/latest/download/chiropum-linux.zip"><img src="img/descargar-linux.svg" alt="Descargar gratis para Linux" width="300"></a>
 
 **Gratis · Sin publicidad · Sin compras con dinero real · Sin instalar nada**
 
@@ -18,8 +18,6 @@ Disparos en primera persona, partidas cortas y nada de vueltas: abrís, elegís 
 <img src="img/partida.gif" alt="Partidas contra bots en la ciudad, las catacumbas y la base marciana" width="600">
 
 </div>
-
-> 🚧 **La primera versión para PC sale muy pronto.** Tocá **Watch → Custom → Releases** arriba y GitHub te avisa.
 
 ## 💥 Elegí tu pelea
 
@@ -56,7 +54,7 @@ Disparos en primera persona, partidas cortas y nada de vueltas: abrís, elegís 
 
 ## 🚀 A jugar en un minuto
 
-1. **Descargá** el archivo para [Windows](https://github.com/sehogas/chiropum/releases) o [Linux](https://github.com/sehogas/chiropum/releases).
+1. **Descargá** el archivo para [Windows](https://github.com/sehogas/chiropum/releases/latest/download/chiropum-windows.zip) o [Linux](https://github.com/sehogas/chiropum/releases/latest/download/chiropum-linux.zip).
 2. **Descomprimilo** en una carpeta tuya, como Documentos. Adentro hay un solo archivo.
 3. **Abrilo.** No hay registro ni contraseña: tu cuenta se crea sola.
 

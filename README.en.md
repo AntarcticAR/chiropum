@@ -7,9 +7,9 @@
 **Greys, reptilians and insectoids are at war, and someone is missing: you.**<br>
 First-person shooting, short matches, no fuss: open it, pick a mode and you are in.
 
-<a href="https://github.com/sehogas/chiropum/releases"><img src="img/download-windows.svg" alt="Free download for Windows" width="300"></a>
+<a href="https://github.com/sehogas/chiropum/releases/latest/download/chiropum-windows.zip"><img src="img/download-windows.svg" alt="Free download for Windows" width="300"></a>
 &nbsp;
-<a href="https://github.com/sehogas/chiropum/releases"><img src="img/download-linux.svg" alt="Free download for Linux" width="300"></a>
+<a href="https://github.com/sehogas/chiropum/releases/latest/download/chiropum-linux.zip"><img src="img/download-linux.svg" alt="Free download for Linux" width="300"></a>
 
 **Free · No ads · Nothing sold for real money · Nothing to install**
 
@@ -18,8 +18,6 @@ First-person shooting, short matches, no fuss: open it, pick a mode and you are 
 <img src="img/partida.gif" alt="Matches against bots in the city, the catacombs and the Martian base" width="600">
 
 </div>
-
-> 🚧 **The first PC version is coming very soon.** Click **Watch → Custom → Releases** above and GitHub will let you know.
 
 ## 💥 Pick your fight
 
@@ -56,7 +54,7 @@ First-person shooting, short matches, no fuss: open it, pick a mode and you are 
 
 ## 🚀 Playing in a minute
 
-1. **Download** the file for [Windows](https://github.com/sehogas/chiropum/releases) or [Linux](https://github.com/sehogas/chiropum/releases).
+1. **Download** the file for [Windows](https://github.com/sehogas/chiropum/releases/latest/download/chiropum-windows.zip) or [Linux](https://github.com/sehogas/chiropum/releases/latest/download/chiropum-linux.zip).
 2. **Unzip it** in a folder of yours, such as Documents. There is a single file inside.
 3. **Open it.** No sign-up, no password: your account is created for you.
 
