@@ -13,7 +13,7 @@ First-person shooting, short matches, no fuss: open it, pick a mode and you are 
 
 **Free · No ads · Nothing sold for real money · Nothing to install**
 
-[▶️ **Watch the trailer**](https://www.youtube.com/watch?v=bgkx1dTOKWE) · [🇪🇸 Leer en español](README.md)
+[▶️ **Watch the trailer**](https://www.youtube.com/watch?v=aq0sSSd9hJI) · [🇪🇸 Leer en español](README.md)
 
 <img src="img/partida.gif" alt="Matches against bots, on the ground and in the air" width="600">
 
