@@ -2,9 +2,9 @@
 
 <img src="img/portada.png" alt="ChiroPum! Three armed aliens ready to fight" width="100%">
 
-# 👽 Three species. Three arenas. Zero patience.
+# 👽 Ten races. Four arenas. And now they fly.
 
-**Greys, reptilians and insectoids are at war, and someone is missing: you.**<br>
+**The aliens are at war, on the ground and in the air, and someone is missing: you.**<br>
 First-person shooting, short matches, no fuss: open it, pick a mode and you are in.
 
 <a href="https://github.com/AntarcticAR/chiropum/releases/latest/download/chiropum-windows.zip"><img src="img/download-windows.svg" alt="Free download for Windows" width="300"></a>
@@ -15,7 +15,7 @@ First-person shooting, short matches, no fuss: open it, pick a mode and you are 
 
 [▶️ **Watch the trailer**](https://www.youtube.com/watch?v=bgkx1dTOKWE) · [🇪🇸 Leer en español](README.md)
 
-<img src="img/partida.gif" alt="Matches against bots in the city, the catacombs and the Martian base" width="600">
+<img src="img/partida.gif" alt="Matches against bots, on the ground and in the air" width="600">
 
 </div>
 
@@ -23,24 +23,39 @@ First-person shooting, short matches, no fuss: open it, pick a mode and you are 
 
 | | Mode | How to win |
 |:-:|---|---|
-| 🔵🔴 | **Team Deathmatch** | Four against four. First team to 40 kills |
-| 💀 | **Free For All** | Everyone for themselves, up to 20 kills. Trust no one |
-| 🔪 | **Gun Game** | Every kill swaps your weapon. The last one is the knife |
+| 🔵🔴 | **Team Battle** | Four against four, or six against six in Metropolis. First team to 40 kills |
+| 💀 | **Free for All** | Everyone for themselves, up to 20 kills. Trust no one |
+| 🔪 | **Weapon Race** | Every kill swaps your weapon. The last one is the knife |
 
 **Nobody online?** Bots fill the match. You can also play alone against them.
 
-## 🗺️ Three arenas, three ways to fight
+**Playing with friends?** Create a private room and share the code: fight each other or team up against bots.
+
+## 🪽 Time to fly
+
+<div align="center"><img src="img/volar.jpg" alt="Flying over the Martian base" width="600"></div>
+
+The **Anunnaki** and the **Draconian** have wings. Everyone else can get **boosters** mid-match: reach the towers, go in
+through the upper windows and attack from the air.
+
+## 🗺️ Four arenas, four ways to fight
 
 <table>
 <tr>
-<td width="33%"><img src="img/marte.jpg" alt="Martian base"></td>
-<td width="33%"><img src="img/ciudad.jpg" alt="City"></td>
-<td width="33%"><img src="img/catacumbas.jpg" alt="Catacombs"></td>
+<td width="50%"><img src="img/marte.jpg" alt="Martian base"></td>
+<td width="50%"><img src="img/metropolis.jpg" alt="Metropolis"></td>
 </tr>
 <tr>
 <td align="center"><b>Martian base</b><br>Gain height on platforms, bridges and containers</td>
-<td align="center"><b>City</b><br>Long streets, cars and scaffolding: watch the corners</td>
-<td align="center"><b>Catacombs</b><br>Dark corridors, torches and scares at arm's length</td>
+<td align="center"><b>Metropolis</b><br>The biggest one: up to 16 players among houses and avenues</td>
+</tr>
+<tr>
+<td><img src="img/ciudad.jpg" alt="City"></td>
+<td><img src="img/catacumbas.jpg" alt="Catacombs"></td>
+</tr>
+<tr>
+<td align="center"><b>City</b><br>Long streets, cars and two-storey houses: watch the windows</td>
+<td align="center"><b>Catacombs</b><br>Dark corridors, a castle and scares at arm's length</td>
 </tr>
 </table>
 
@@ -50,13 +65,14 @@ First-person shooting, short matches, no fuss: open it, pick a mode and you are 
 - 🫥 **Hide** in bushes, under tables or in the shadows: bots will not see you.
 - 💣 **Plant a bomb** and set it off just as they walk by.
 - 🔫 **Eight weapons**, from rifle to sniper.
+- 🪙 **Spend your coins** mid-match: a shield, health, boosters or another weapon.
 - 🏆 **Level up**, unlock characters and start a **clan** to climb the weekly ranking.
 
 ## 🚀 Playing in a minute
 
 1. **Download** the file for [Windows](https://github.com/AntarcticAR/chiropum/releases/latest/download/chiropum-windows.zip) or [Linux](https://github.com/AntarcticAR/chiropum/releases/latest/download/chiropum-linux.zip).
 2. **Unzip it** in a folder of yours, such as Documents. There is a single file inside.
-3. **Open it.** No sign-up, no password: your account is created for you.
+3. **Open it.** No sign-up, no password: your account is created for you. A one-minute tutorial teaches you the basics and gives you a free character.
 
 When a new version comes out, the game tells you and **updates itself**.
 
@@ -88,6 +104,7 @@ Some programs drop the execute permission when unzipping. Restore it with <code>
 | Run | `Shift` | | Grenade | `G` |
 | Crouch | `C` | | Bomb, and detonate it | `F` |
 | Reload | `R` | | Scoreboard | `Tab` |
+| Fly | `Space` in mid-air | | Buy | `B` |
 
 Left-handed? A second set of keys is ready to use, and all of them can be changed in **Settings → Controls**.
 
@@ -99,6 +116,7 @@ join the fight.
 <div align="center">
 <br>
 <b>Follow us</b><br>
+<a href="https://antarctic.ar/en/">antarctic.ar</a> ·
 <a href="https://www.youtube.com/@AntarcticAR">YouTube</a> ·
 <a href="https://www.instagram.com/antarctic.ar">Instagram</a> ·
 <a href="https://www.tiktok.com/@antarctic.ar">TikTok</a> ·

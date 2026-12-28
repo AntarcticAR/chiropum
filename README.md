@@ -2,9 +2,9 @@
 
 <img src="img/portada.png" alt="ChiroPum! Tres extraterrestres armados y listos para pelear" width="100%">
 
-# 👽 Tres razas. Tres arenas. Cero paciencia.
+# 👽 Diez razas. Cuatro arenas. Y ahora vuelan.
 
-**Grises, reptilianos e insectoides se están peleando, y falta alguien: vos.**<br>
+**Los extraterrestres se están peleando, por tierra y por aire, y falta alguien: vos.**<br>
 Disparos en primera persona, partidas cortas y nada de vueltas: abrís, elegís y estás adentro.
 
 <a href="https://github.com/AntarcticAR/chiropum/releases/latest/download/chiropum-windows.zip"><img src="img/descargar-windows.svg" alt="Descargar gratis para Windows" width="300"></a>
@@ -15,7 +15,7 @@ Disparos en primera persona, partidas cortas y nada de vueltas: abrís, elegís 
 
 [▶️ **Mirá el tráiler**](https://www.youtube.com/watch?v=bgkx1dTOKWE) · [🇬🇧 Read this in English](README.en.md)
 
-<img src="img/partida.gif" alt="Partidas contra bots en la ciudad, las catacumbas y la base marciana" width="600">
+<img src="img/partida.gif" alt="Partidas contra bots, por tierra y volando" width="600">
 
 </div>
 
@@ -23,24 +23,39 @@ Disparos en primera persona, partidas cortas y nada de vueltas: abrís, elegís 
 
 | | Modo | Cómo se gana |
 |:-:|---|---|
-| 🔵🔴 | **Team Deathmatch** | Cuatro contra cuatro. El primer equipo en sumar 40 bajas |
-| 💀 | **Free For All** | Todos contra todos, hasta 20 bajas. No confíes en nadie |
-| 🔪 | **Gun Game** | Cada baja te cambia el arma. La última es con cuchillo |
+| 🔵🔴 | **Batalla por equipos** | Cuatro contra cuatro, o seis contra seis en Metrópolis. El primer equipo en sumar 40 bajas |
+| 💀 | **Todos contra todos** | Cada uno por su cuenta, hasta 20 bajas. No confíes en nadie |
+| 🔪 | **Carrera de armas** | Cada baja te cambia el arma. La última es con cuchillo |
 
 **¿No hay nadie conectado?** Los bots completan la partida. También podés jugar solo contra ellos.
 
-## 🗺️ Tres arenas, tres maneras de pelear
+**¿Son varios?** Creá una sala privada y pasales el código: juegan entre ustedes o todos juntos contra los bots.
+
+## 🪽 ¡A volar!
+
+<div align="center"><img src="img/volar.jpg" alt="Volando sobre la base marciana" width="600"></div>
+
+El **Anunnaki** y el **Draconiano** tienen alas. Los demás pueden conseguir **propulsores** en plena partida: subí a las
+torres, entrá por las ventanas de arriba y atacá desde el aire.
+
+## 🗺️ Cuatro arenas, cuatro maneras de pelear
 
 <table>
 <tr>
-<td width="33%"><img src="img/marte.jpg" alt="Base marciana"></td>
-<td width="33%"><img src="img/ciudad.jpg" alt="Ciudad"></td>
-<td width="33%"><img src="img/catacumbas.jpg" alt="Catacumbas"></td>
+<td width="50%"><img src="img/marte.jpg" alt="Base marciana"></td>
+<td width="50%"><img src="img/metropolis.jpg" alt="Metrópolis"></td>
 </tr>
 <tr>
 <td align="center"><b>Base marciana</b><br>Ganá altura entre plataformas, puentes y contenedores</td>
-<td align="center"><b>Ciudad</b><br>Calles largas, autos y andamios: cuidado con las esquinas</td>
-<td align="center"><b>Catacumbas</b><br>Pasillos oscuros, antorchas y sustos a dos metros</td>
+<td align="center"><b>Metrópolis</b><br>La más grande: hasta 16 jugadores entre casas y avenidas</td>
+</tr>
+<tr>
+<td><img src="img/ciudad.jpg" alt="Ciudad"></td>
+<td><img src="img/catacumbas.jpg" alt="Catacumbas"></td>
+</tr>
+<tr>
+<td align="center"><b>Ciudad</b><br>Calles largas, autos y casas de dos pisos: cuidado con las ventanas</td>
+<td align="center"><b>Catacumbas</b><br>Pasillos oscuros, un castillo y sustos a dos metros</td>
 </tr>
 </table>
 
@@ -50,13 +65,14 @@ Disparos en primera persona, partidas cortas y nada de vueltas: abrís, elegís 
 - 🫥 **Escondete** en los arbustos, bajo las mesas o en la sombra: los bots no te ven.
 - 💣 **Dejá una bomba** y detonala justo cuando pasan.
 - 🔫 **Ocho armas**, del rifle al francotirador.
+- 🪙 **Gastá tus monedas** en plena partida: escudo, vida, propulsores u otra arma.
 - 🏆 **Subí de nivel**, desbloqueá personajes y armá un **clan** para pelear la clasificación semanal.
 
 ## 🚀 A jugar en un minuto
 
 1. **Descargá** el archivo para [Windows](https://github.com/AntarcticAR/chiropum/releases/latest/download/chiropum-windows.zip) o [Linux](https://github.com/AntarcticAR/chiropum/releases/latest/download/chiropum-linux.zip).
 2. **Descomprimilo** en una carpeta tuya, como Documentos. Adentro hay un solo archivo.
-3. **Abrilo.** No hay registro ni contraseña: tu cuenta se crea sola.
+3. **Abrilo.** No hay registro ni contraseña: tu cuenta se crea sola. Un tutorial de un minuto te enseña lo básico y te regala un personaje.
 
 Cuando salga una versión nueva, el juego te avisa y **se actualiza solo**.
 
@@ -90,6 +106,7 @@ internet.
 | Correr | `Shift` | | Granada | `G` |
 | Agacharse | `C` | | Bomba, y detonarla | `F` |
 | Recargar | `R` | | Puntuación | `Tab` |
+| Volar | `Espacio` en el aire | | Comprar | `B` |
 
 ¿Zurdo? Hay un segundo juego de teclas listo para usar, y todas se cambian en **Ajustes → Controles**.
 
@@ -101,6 +118,7 @@ llegue más gente a la pelea.
 <div align="center">
 <br>
 <b>Seguinos</b><br>
+<a href="https://antarctic.ar/es/">antarctic.ar</a> ·
 <a href="https://www.youtube.com/@AntarcticAR">YouTube</a> ·
 <a href="https://www.instagram.com/antarctic.ar">Instagram</a> ·
 <a href="https://www.tiktok.com/@antarctic.ar">TikTok</a> ·
