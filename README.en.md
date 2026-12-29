@@ -2,7 +2,7 @@
 
 <img src="img/portada.png" alt="ChiroPum! Three armed aliens ready to fight" width="100%">
 
-# 👽 Ten races. Four arenas. And now they fly.
+# 👽 Ten races. Five arenas. And they fly, too.
 
 **The aliens are at war, on the ground and in the air, and someone is missing: you.**<br>
 First-person shooting, short matches, no fuss: open it, pick a mode and you are in.
@@ -23,7 +23,7 @@ First-person shooting, short matches, no fuss: open it, pick a mode and you are 
 
 | | Mode | How to win |
 |:-:|---|---|
-| 🔵🔴 | **Team Battle** | Four against four, or six against six in Metropolis. First team to 40 kills |
+| 🔵🔴 | **Team Battle** | Four against four, or six against six on the big maps. First team to 40 kills |
 | 💀 | **Free for All** | Everyone for themselves, up to 20 kills. Trust no one |
 | 🔪 | **Weapon Race** | Every kill swaps your weapon. The last one is the knife |
 
@@ -33,29 +33,33 @@ First-person shooting, short matches, no fuss: open it, pick a mode and you are 
 
 ## 🪽 Time to fly
 
-<div align="center"><img src="img/volar.jpg" alt="Flying over the Martian base" width="600"></div>
+<div align="center"><img src="img/volar.jpg" alt="Flying over the snow, next to the flying saucer" width="600"></div>
 
 The **Anunnaki** and the **Draconian** have wings. Everyone else can get **boosters** mid-match: reach the towers, go in
 through the upper windows and attack from the air.
 
-## 🗺️ Four arenas, four ways to fight
+## 🗺️ Five arenas, five ways to fight
+
+<div align="center"><img src="img/antartida.jpg" alt="The Antarctica File" width="100%"><br>
+<b>The Antarctica File</b><br><b>New.</b> A hundred metres of snow for long shots: a crashed flying saucer, igloos, towers and penguins. Up to 16 players</div>
+<br>
 
 <table>
 <tr>
-<td width="50%"><img src="img/marte.jpg" alt="Martian base"></td>
-<td width="50%"><img src="img/metropolis.jpg" alt="Metropolis"></td>
+<td width="50%"><img src="img/ciudad.jpg" alt="City of Fury"></td>
+<td width="50%"><img src="img/metropolis.jpg" alt="Rush Hour"></td>
 </tr>
 <tr>
-<td align="center"><b>Martian base</b><br>Gain height on platforms, bridges and containers</td>
-<td align="center"><b>Metropolis</b><br>The biggest one: up to 16 players among houses and avenues</td>
+<td align="center"><b>City of Fury</b><br>Night and rain, a market at the crossroads and windows everywhere</td>
+<td align="center"><b>Rush Hour</b><br>Avenues packed with cars at sunset. Up to 16 players</td>
 </tr>
 <tr>
-<td><img src="img/ciudad.jpg" alt="City"></td>
-<td><img src="img/catacumbas.jpg" alt="Catacombs"></td>
+<td width="50%"><img src="img/marte.jpg" alt="Mars Is Not Responding"></td>
+<td width="50%"><img src="img/catacumbas.jpg" alt="Nobody Leaves at Night"></td>
 </tr>
 <tr>
-<td align="center"><b>City</b><br>Long streets, cars and two-storey houses: watch the windows</td>
-<td align="center"><b>Catacombs</b><br>Dark corridors, a castle and scares at arm's length</td>
+<td align="center"><b>Mars Is Not Responding</b><br>Gain height on platforms, bridges and containers</td>
+<td align="center"><b>Nobody Leaves at Night</b><br>Dark corridors, a castle and scares at arm's length</td>
 </tr>
 </table>
 
@@ -64,7 +68,7 @@ through the upper windows and attack from the air.
 - 🧗 **Climb** crates, cars and roofs, and strike from where nobody looks.
 - 🫥 **Hide** in bushes, under tables or in the shadows: bots will not see you.
 - 💣 **Plant a bomb** and set it off just as they walk by.
-- 🔫 **Eight weapons**, from rifle to sniper.
+- 🔫 **Six weapons**, from knife to sniper. Take them from the rivals you defeat.
 - 🪙 **Spend your coins** mid-match: a shield, health, boosters or another weapon.
 - 🏆 **Level up**, unlock characters and start a **clan** to climb the weekly ranking.
 
@@ -100,11 +104,12 @@ Some programs drop the execute permission when unzipping. Restore it with <code>
 | Action | Key | | Action | Key |
 |---|---|---|---|---|
 | Move | `W` `A` `S` `D` | | Shoot | Left click |
-| Jump and climb | `Space` | | Aim down sights | `Q` |
+| Jump and climb | `Space` | | Aim down sights | Right click |
 | Run | `Shift` | | Grenade | `G` |
 | Crouch | `C` | | Bomb, and detonate it | `F` |
 | Reload | `R` | | Scoreboard | `Tab` |
 | Fly | `Space` in mid-air | | Buy | `B` |
+| Switch weapon | Mouse wheel | | Pick up a weapon | `E` |
 
 Left-handed? A second set of keys is ready to use, and all of them can be changed in **Settings → Controls**.
 

@@ -2,7 +2,7 @@
 
 <img src="img/portada.png" alt="ChiroPum! Tres extraterrestres armados y listos para pelear" width="100%">
 
-# 👽 Diez razas. Cuatro arenas. Y ahora vuelan.
+# 👽 Diez razas. Cinco arenas. Y encima vuelan.
 
 **Los extraterrestres se están peleando, por tierra y por aire, y falta alguien: vos.**<br>
 Disparos en primera persona, partidas cortas y nada de vueltas: abrís, elegís y estás adentro.
@@ -23,7 +23,7 @@ Disparos en primera persona, partidas cortas y nada de vueltas: abrís, elegís 
 
 | | Modo | Cómo se gana |
 |:-:|---|---|
-| 🔵🔴 | **Batalla por equipos** | Cuatro contra cuatro, o seis contra seis en Metrópolis. El primer equipo en sumar 40 bajas |
+| 🔵🔴 | **Batalla por equipos** | Cuatro contra cuatro, o seis contra seis en los mapas grandes. El primer equipo en sumar 40 bajas |
 | 💀 | **Todos contra todos** | Cada uno por su cuenta, hasta 20 bajas. No confíes en nadie |
 | 🔪 | **Carrera de armas** | Cada baja te cambia el arma. La última es con cuchillo |
 
@@ -33,29 +33,33 @@ Disparos en primera persona, partidas cortas y nada de vueltas: abrís, elegís 
 
 ## 🪽 ¡A volar!
 
-<div align="center"><img src="img/volar.jpg" alt="Volando sobre la base marciana" width="600"></div>
+<div align="center"><img src="img/volar.jpg" alt="Volando sobre la nieve, junto al plato volador" width="600"></div>
 
 El **Anunnaki** y el **Draconiano** tienen alas. Los demás pueden conseguir **propulsores** en plena partida: subí a las
 torres, entrá por las ventanas de arriba y atacá desde el aire.
 
-## 🗺️ Cuatro arenas, cuatro maneras de pelear
+## 🗺️ Cinco arenas, cinco maneras de pelear
+
+<div align="center"><img src="img/antartida.jpg" alt="Expediente Antártida" width="100%"><br>
+<b>Expediente Antártida</b><br><b>Nuevo.</b> Cien metros de nieve para tirar de lejos: un plato volador caído, iglúes, torres y pingüinos. Hasta 16 jugadores</div>
+<br>
 
 <table>
 <tr>
-<td width="50%"><img src="img/marte.jpg" alt="Base marciana"></td>
-<td width="50%"><img src="img/metropolis.jpg" alt="Metrópolis"></td>
+<td width="50%"><img src="img/ciudad.jpg" alt="La ciudad de la furia"></td>
+<td width="50%"><img src="img/metropolis.jpg" alt="Hora pico"></td>
 </tr>
 <tr>
-<td align="center"><b>Base marciana</b><br>Ganá altura entre plataformas, puentes y contenedores</td>
-<td align="center"><b>Metrópolis</b><br>La más grande: hasta 16 jugadores entre casas y avenidas</td>
+<td align="center"><b>La ciudad de la furia</b><br>De noche y con lluvia: un mercado en el cruce y ventanas por todos lados</td>
+<td align="center"><b>Hora pico</b><br>Avenidas llenas de autos al atardecer. Hasta 16 jugadores</td>
 </tr>
 <tr>
-<td><img src="img/ciudad.jpg" alt="Ciudad"></td>
-<td><img src="img/catacumbas.jpg" alt="Catacumbas"></td>
+<td width="50%"><img src="img/marte.jpg" alt="Marte no responde"></td>
+<td width="50%"><img src="img/catacumbas.jpg" alt="Nadie sale de noche"></td>
 </tr>
 <tr>
-<td align="center"><b>Ciudad</b><br>Calles largas, autos y casas de dos pisos: cuidado con las ventanas</td>
-<td align="center"><b>Catacumbas</b><br>Pasillos oscuros, un castillo y sustos a dos metros</td>
+<td align="center"><b>Marte no responde</b><br>Ganá altura entre plataformas, puentes y contenedores</td>
+<td align="center"><b>Nadie sale de noche</b><br>Pasillos oscuros, un castillo y sustos a dos metros</td>
 </tr>
 </table>
 
@@ -64,7 +68,7 @@ torres, entrá por las ventanas de arriba y atacá desde el aire.
 - 🧗 **Trepá** a cajas, autos y techos, y atacá desde donde nadie mira.
 - 🫥 **Escondete** en los arbustos, bajo las mesas o en la sombra: los bots no te ven.
 - 💣 **Dejá una bomba** y detonala justo cuando pasan.
-- 🔫 **Ocho armas**, del rifle al francotirador.
+- 🔫 **Seis armas**, del cuchillo al francotirador. Sacáselas a los rivales que elimines.
 - 🪙 **Gastá tus monedas** en plena partida: escudo, vida, propulsores u otra arma.
 - 🏆 **Subí de nivel**, desbloqueá personajes y armá un **clan** para pelear la clasificación semanal.
 
@@ -102,11 +106,12 @@ internet.
 | Acción | Tecla | | Acción | Tecla |
 |---|---|---|---|---|
 | Moverse | `W` `A` `S` `D` | | Disparar | Clic izquierdo |
-| Saltar y trepar | `Espacio` | | Apuntar con mira | `Q` |
+| Saltar y trepar | `Espacio` | | Apuntar con mira | Clic derecho |
 | Correr | `Shift` | | Granada | `G` |
 | Agacharse | `C` | | Bomba, y detonarla | `F` |
 | Recargar | `R` | | Puntuación | `Tab` |
 | Volar | `Espacio` en el aire | | Comprar | `B` |
+| Cambiar de arma | Rueda del mouse | | Agarrar un arma | `E` |
 
 ¿Zurdo? Hay un segundo juego de teclas listo para usar, y todas se cambian en **Ajustes → Controles**.
 
