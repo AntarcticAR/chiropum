@@ -41,7 +41,7 @@ torres, entrá por las ventanas de arriba y atacá desde el aire. Pero ojo: **si
 ## 🎭 Elegí quién sos
 
 **Nueve razas de extraterrestres**, todas rehechas en esta versión: se desbloquean con las monedas que ganás jugando. ¿Preferís
-un humano? Hay **diez personajes humanos gratis** esperándote en la tienda del juego.
+un humano? Hay **doce personajes humanos gratis** esperándote en la tienda del juego.
 
 ## 🗺️ Cinco arenas, cinco maneras de pelear
 

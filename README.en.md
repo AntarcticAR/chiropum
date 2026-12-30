@@ -41,7 +41,7 @@ through the upper windows and attack from the air. Careful, though: **they blow 
 ## 🎭 Choose who you are
 
 **Nine alien races**, all remade in this version: unlock them with the coins you earn by playing. Rather be human? There are
-**ten free human characters** waiting for you in the in-game shop.
+**twelve free human characters** waiting for you in the in-game shop.
 
 ## 🗺️ Five arenas, five ways to fight
 
