@@ -2,7 +2,7 @@
 
 <img src="img/portada.png" alt="ChiroPum! Tres extraterrestres armados y listos para pelear" width="100%">
 
-# 👽 Diez razas. Cinco arenas. Y encima vuelan.
+# 👽 Nueve razas. Cinco arenas. Y encima vuelan.
 
 **Los extraterrestres se están peleando, por tierra y por aire, y falta alguien: vos.**<br>
 Disparos en primera persona, partidas cortas y nada de vueltas: abrís, elegís y estás adentro.
@@ -36,12 +36,17 @@ Disparos en primera persona, partidas cortas y nada de vueltas: abrís, elegís 
 <div align="center"><img src="img/volar.jpg" alt="Volando sobre la nieve, junto al plato volador" width="600"></div>
 
 El **Anunnaki** y el **Draconiano** tienen alas. Los demás pueden conseguir **propulsores** en plena partida: subí a las
-torres, entrá por las ventanas de arriba y atacá desde el aire.
+torres, entrá por las ventanas de arriba y atacá desde el aire. Pero ojo: **si les disparan, estallan**.
+
+## 🎭 Elegí quién sos
+
+**Nueve razas de extraterrestres**, todas rehechas en esta versión: se desbloquean con las monedas que ganás jugando. ¿Preferís
+un humano? Hay **diez personajes humanos gratis** esperándote en la tienda del juego.
 
 ## 🗺️ Cinco arenas, cinco maneras de pelear
 
 <div align="center"><img src="img/antartida.jpg" alt="Expediente Antártida" width="100%"><br>
-<b>Expediente Antártida</b><br><b>Nuevo.</b> Cien metros de nieve para tirar de lejos: un plato volador caído, iglúes, torres y pingüinos. Hasta 16 jugadores</div>
+<b>Expediente Antártida</b><br>Cien metros de nieve para tirar de lejos: un plato volador caído, iglúes, torres y pingüinos. Hasta 16 jugadores</div>
 <br>
 
 <table>
@@ -70,7 +75,7 @@ torres, entrá por las ventanas de arriba y atacá desde el aire.
 - 💣 **Dejá una bomba** y detonala justo cuando pasan.
 - 🔫 **Seis armas**, del cuchillo al francotirador. Sacáselas a los rivales que elimines.
 - 🪙 **Gastá tus monedas** en plena partida: escudo, vida, propulsores u otra arma.
-- 🏆 **Subí de nivel**, desbloqueá personajes y armá un **clan** para pelear la clasificación semanal.
+- 🏆 **Subí de nivel**, desbloqueá razas y armá un **clan** para pelear la clasificación semanal.
 
 ## 🚀 A jugar en un minuto
 

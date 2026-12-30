@@ -2,7 +2,7 @@
 
 <img src="img/portada.png" alt="ChiroPum! Three armed aliens ready to fight" width="100%">
 
-# 👽 Ten races. Five arenas. And they fly, too.
+# 👽 Nine races. Five arenas. And they fly, too.
 
 **The aliens are at war, on the ground and in the air, and someone is missing: you.**<br>
 First-person shooting, short matches, no fuss: open it, pick a mode and you are in.
@@ -36,12 +36,17 @@ First-person shooting, short matches, no fuss: open it, pick a mode and you are 
 <div align="center"><img src="img/volar.jpg" alt="Flying over the snow, next to the flying saucer" width="600"></div>
 
 The **Anunnaki** and the **Draconian** have wings. Everyone else can get **boosters** mid-match: reach the towers, go in
-through the upper windows and attack from the air.
+through the upper windows and attack from the air. Careful, though: **they blow up when shot**.
+
+## 🎭 Choose who you are
+
+**Nine alien races**, all remade in this version: unlock them with the coins you earn by playing. Rather be human? There are
+**ten free human characters** waiting for you in the in-game shop.
 
 ## 🗺️ Five arenas, five ways to fight
 
 <div align="center"><img src="img/antartida.jpg" alt="The Antarctica File" width="100%"><br>
-<b>The Antarctica File</b><br><b>New.</b> A hundred metres of snow for long shots: a crashed flying saucer, igloos, towers and penguins. Up to 16 players</div>
+<b>The Antarctica File</b><br>A hundred metres of snow for long shots: a crashed flying saucer, igloos, towers and penguins. Up to 16 players</div>
 <br>
 
 <table>
@@ -70,7 +75,7 @@ through the upper windows and attack from the air.
 - 💣 **Plant a bomb** and set it off just as they walk by.
 - 🔫 **Six weapons**, from knife to sniper. Take them from the rivals you defeat.
 - 🪙 **Spend your coins** mid-match: a shield, health, boosters or another weapon.
-- 🏆 **Level up**, unlock characters and start a **clan** to climb the weekly ranking.
+- 🏆 **Level up**, unlock races and start a **clan** to climb the weekly ranking.
 
 ## 🚀 Playing in a minute
 
