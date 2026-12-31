@@ -40,13 +40,13 @@ torres, entrá por las ventanas de arriba y atacá desde el aire. Pero ojo: **si
 
 ## 🎭 Elegí quién sos
 
-**Nueve razas de extraterrestres**, todas rehechas en esta versión: se desbloquean con las monedas que ganás jugando. ¿Preferís
+**Nueve razas de extraterrestres**: se desbloquean con las monedas que ganás jugando. ¿Preferís
 un humano? Hay **doce personajes humanos gratis** esperándote en la tienda del juego.
 
 ## 🗺️ Cinco arenas, cinco maneras de pelear
 
 <div align="center"><img src="img/antartida.jpg" alt="Expediente Antártida" width="100%"><br>
-<b>Expediente Antártida</b><br>Cien metros de nieve para tirar de lejos: un plato volador caído, iglúes, torres y pingüinos. Hasta 16 jugadores</div>
+<b>Expediente Antártida</b><br>Cien metros de nieve para tirar de lejos: un plato volador caído, iglúes, torres y pingüinos que andan sueltos. Hasta 16 jugadores</div>
 <br>
 
 <table>
@@ -56,15 +56,15 @@ un humano? Hay **doce personajes humanos gratis** esperándote en la tienda del 
 </tr>
 <tr>
 <td align="center"><b>La ciudad de la furia</b><br>De noche y con lluvia: un mercado en el cruce y ventanas por todos lados</td>
-<td align="center"><b>Hora pico</b><br>Avenidas llenas de autos al atardecer. Hasta 16 jugadores</td>
+<td align="center"><b>Hora pico</b><br>Avenidas llenas de autos al atardecer y una nave estrellada en un edificio. Hasta 16 jugadores</td>
 </tr>
 <tr>
 <td width="50%"><img src="img/marte.jpg" alt="Marte no responde"></td>
 <td width="50%"><img src="img/catacumbas.jpg" alt="Nadie sale de noche"></td>
 </tr>
 <tr>
-<td align="center"><b>Marte no responde</b><br>Ganá altura entre plataformas, puentes y contenedores</td>
-<td align="center"><b>Nadie sale de noche</b><br>Pasillos oscuros, un castillo y sustos a dos metros</td>
+<td align="center"><b>Marte no responde</b><br>Ganá altura entre plataformas, puentes y contenedores, con un plato volador de testigo</td>
+<td align="center"><b>Nadie sale de noche</b><br>Pasillos oscuros, un castillo, sustos a dos metros y algo que flota en el cielo</td>
 </tr>
 </table>
 

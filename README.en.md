@@ -40,13 +40,13 @@ through the upper windows and attack from the air. Careful, though: **they blow 
 
 ## 🎭 Choose who you are
 
-**Nine alien races**, all remade in this version: unlock them with the coins you earn by playing. Rather be human? There are
+**Nine alien races**: unlock them with the coins you earn by playing. Rather be human? There are
 **twelve free human characters** waiting for you in the in-game shop.
 
 ## 🗺️ Five arenas, five ways to fight
 
 <div align="center"><img src="img/antartida.jpg" alt="The Antarctica File" width="100%"><br>
-<b>The Antarctica File</b><br>A hundred metres of snow for long shots: a crashed flying saucer, igloos, towers and penguins. Up to 16 players</div>
+<b>The Antarctica File</b><br>A hundred metres of snow for long shots: a crashed flying saucer, igloos, towers and wandering penguins. Up to 16 players</div>
 <br>
 
 <table>
@@ -56,15 +56,15 @@ through the upper windows and attack from the air. Careful, though: **they blow 
 </tr>
 <tr>
 <td align="center"><b>City of Fury</b><br>Night and rain, a market at the crossroads and windows everywhere</td>
-<td align="center"><b>Rush Hour</b><br>Avenues packed with cars at sunset. Up to 16 players</td>
+<td align="center"><b>Rush Hour</b><br>Avenues packed with cars at sunset and a ship crashed into a building. Up to 16 players</td>
 </tr>
 <tr>
 <td width="50%"><img src="img/marte.jpg" alt="Mars Is Not Responding"></td>
 <td width="50%"><img src="img/catacumbas.jpg" alt="Nobody Leaves at Night"></td>
 </tr>
 <tr>
-<td align="center"><b>Mars Is Not Responding</b><br>Gain height on platforms, bridges and containers</td>
-<td align="center"><b>Nobody Leaves at Night</b><br>Dark corridors, a castle and scares at arm's length</td>
+<td align="center"><b>Mars Is Not Responding</b><br>Gain height on platforms, bridges and containers while a flying saucer watches</td>
+<td align="center"><b>Nobody Leaves at Night</b><br>Dark corridors, a castle, scares at arm's length and something floating in the sky</td>
 </tr>
 </table>
 
