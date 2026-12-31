@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="img/portada.png" alt="ChiroPum! Tres extraterrestres armados y listos para pelear" width="100%">
+<img src="img/portada.png" alt="ChiroPum! Chiro dispara contra un reptiliano, un draconiano y un gris en la Antártida" width="100%">
 
 # 👽 Nueve razas. Cinco arenas. Y encima vuelan.
 

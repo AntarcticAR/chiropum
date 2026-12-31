@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="img/portada.png" alt="ChiroPum! Three armed aliens ready to fight" width="100%">
+<img src="img/portada.png" alt="ChiroPum! Chiro fires at a reptilian, a draconian and a grey in Antarctica" width="100%">
 
 # 👽 Nine races. Five arenas. And they fly, too.
 
